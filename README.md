@@ -10,7 +10,7 @@ I build web applications with React, Next.js and TypeScript, and produce AI vide
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Cinefy](https://github.com/sultanov460/cinefy-portfolio) ([live](https://cinefy-portfolio.vercel.app)) | Film and series discovery with trailers, cast and a watchlist | Next.js, TypeScript, Tailwind CSS |
+| [Cinefy](https://github.com/sultanov460/cinefy-portfolio) | Film and series discovery with trailers, cast and a watchlist | Next.js, TypeScript, Tailwind CSS |
 | [Luca Lombardi](https://github.com/sultanov460/Luca-lombardi) | Full-stack fashion store | Next.js, TypeScript, Redux Toolkit, Firebase, Stripe |
 | [Personal website](https://github.com/sultanov460/sultanov460.github.io) ([live](https://rafiqsultanov.online)) | Portfolio in English, Russian and Azerbaijani | HTML, CSS, JavaScript, WebGL |
 
